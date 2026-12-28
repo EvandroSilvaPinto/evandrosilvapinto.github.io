@@ -255,7 +255,7 @@ section:focus { outline: none; }
 .skills dt { color: var(--muted); padding-top: 0.3rem; }
 .skills dd { font: 600 clamp(1.125rem, 2.2vw, 1.5rem)/1.4 var(--display); }
 
-.schools { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+.schools { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); }
 .school { padding-top: 1rem; border-top: 3px solid var(--accent); }
 .school p { color: var(--muted); }
 .interests { max-width: 44rem; font-size: 1.1875rem; }
@@ -265,7 +265,7 @@ section:focus { outline: none; }
 .contact .wrap {
   display: flex;
   flex-direction: column;
-  min-height: 65svh;
+  min-height: 80svh;
   padding-block: clamp(3.5rem, 8vw, 6rem) 1.5rem;
 }
 .contact h2 {
