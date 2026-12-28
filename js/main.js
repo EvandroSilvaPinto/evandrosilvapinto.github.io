@@ -18,12 +18,12 @@ addEventListener('storage', (event) => {
   if (event.key === KEY || event.key === null) meta.content = event.newValue ?? 'light dark';
 });
 
-// Menu: marca a seção que está no meio da tela.
+// Menu: marca a seção que está a 22% do topo da tela (o contato ocupa 80svh para alcançá-la).
 const observer = new IntersectionObserver((entries) => {
   for (const { target, isIntersecting } of entries) {
     const link = document.querySelector(`.nav a[href="#${target.id}"]`);
     if (isIntersecting) link?.setAttribute('aria-current', 'true');
     else link?.removeAttribute('aria-current');
   }
-}, { rootMargin: '-50% 0px -50% 0px' });
+}, { rootMargin: '-22% 0px -78% 0px' });
 document.querySelectorAll('section[id]').forEach((section) => observer.observe(section));
