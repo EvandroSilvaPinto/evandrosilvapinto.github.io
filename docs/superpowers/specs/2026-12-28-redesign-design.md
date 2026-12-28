@@ -14,4 +14,4 @@ interesses curtos; WhatsApp em um clique; versão limpa para impressão/PDF.
 - Framework com etapa de build: excesso para uma única página.
 - **Escolhida:** HTML, CSS e JavaScript puros, publicados direto no GitHub Pages.
 
-**Pendente:** atividade depois de maio de 2024, situação do mestrado e dados do LinkedIn.
+**Pendente:** situação do mestrado e divergências entre o site antigo e o LinkedIn.

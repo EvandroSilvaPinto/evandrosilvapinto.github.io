@@ -300,18 +300,19 @@ footer { margin-top: auto; padding-top: 3rem; }
     --hero: #fff;
     --bg: #fff;
   }
-  @page { margin: 1.5cm; }
-  body { font-size: 10pt; line-height: 1.4; }
+  @page { margin: 1.2cm 1.5cm; }
+  body { font-size: 9.5pt; line-height: 1.35; }
   .bar, .skip, .actions, .hero img, footer { display: none; }
   .wrap { max-width: none; padding-inline: 0; }
   .hero .wrap { display: block; padding-block: 0 0.5cm; }
   .hero h1 { font-size: 28pt; }
   .intro { max-width: none; font-size: 10pt; }
-  .section { padding-block: 0.5cm; }
+  .section { padding-block: 0.35cm; }
   .section h2, .contact h2 { margin-bottom: 0.3cm; font-size: 16pt; break-after: avoid; }
   .timeline > li { grid-template-columns: 4cm 1fr; break-inside: avoid; }
   .when { padding: 0; border: 0; margin: 0; }
-  .what { padding: 0 0 0.35cm 0; border: 0; }
+  .what { padding: 0 0 0.25cm 0; border: 0; }
+  .what p:not(.where) { max-width: none; margin-top: 0.1cm; }
   .what::before { display: none; }
   .what h3, .school h3 { font-size: 11.5pt; }
   .tech { margin-top: 0.15cm; }
@@ -319,7 +320,7 @@ footer { margin-top: auto; padding-top: 3rem; }
   .skills > div { grid-template-columns: 4cm 1fr; padding-block: 0.15cm; }
   .skills dd, .contact dd { font-size: 10pt; }
   .schools { grid-template-columns: repeat(3, 1fr); break-inside: avoid; }
-  .interests { max-width: none; font-size: 10pt; }
+  .section:has(.interests) { display: none; }
   .contact { border-top: 1px solid var(--line); break-inside: avoid; }
   .contact .wrap { min-height: 0; padding-block: 0.5cm 0; }
   .contact dl { grid-template-columns: 1fr 1fr; gap: 0.2cm; margin: 0; }
